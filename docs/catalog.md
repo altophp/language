@@ -1,6 +1,6 @@
 # Language catalog
 
-The bundled registry contains 62 language definitions. Use the catalog for
+The bundled registry contains 63 language definitions. Use the catalog for
 selection and discovery; use [Lookup](lookup.md) when an identifier is already
 known.
 
@@ -66,6 +66,7 @@ filtered lists of `Language` objects.
 | Protocol Buffers | `.proto` | - | Data |
 | Python | `.py`, `.pyi`, `.pyw` | - | Programming |
 | R | `.r`, `.R`, `.rmd` | - | Programming |
+| reStructuredText | `.rst`, `.rest` | - | Prose |
 | Ruby | `.rb`, `.rake`, `.gemspec` | `Gemfile`, `Rakefile`, `Guardfile`, `Vagrantfile`, `Podfile`, `Capfile`, `Brewfile`, `Berksfile` | Programming |
 | Rust | `.rs` | - | Programming |
 | Sass | `.sass` | - | Stylesheet |

@@ -22,7 +22,7 @@ return new Language(
     slug: 'cpp',
     type: LanguageType::Programming,
     extensions: ['.cpp', '.cc', '.cxx', '.hpp', '.hh', '.hxx'],
-    aliases: ['cpp', 'c++', 'cxx'],
+    aliases: ['cpp', 'c++', 'cc', 'cxx', 'hpp', 'hxx'],
     year: 1985,
     parent: 'c',
     markers: new CodeMarkers(

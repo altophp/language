@@ -27,7 +27,7 @@ echo $language?->name;        // Twig
 echo $language?->type->value; // template
 ```
 
-The package includes 62 lazily loaded definitions and has no runtime dependencies. Catalog tests
+The package includes 63 lazily loaded definitions and has no runtime dependencies. Catalog tests
 check every slug, extension, alias, filename, and parent relationship for consistency.
 
 ## Installation

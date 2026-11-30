@@ -22,7 +22,7 @@ return new Language(
     slug: 'kotlin',
     type: LanguageType::Programming,
     extensions: ['.kt', '.kts'],
-    aliases: ['kotlin', 'kt'],
+    aliases: ['kotlin', 'kt', 'kts'],
     year: 2011,
     markers: new CodeMarkers(
         lineComments: ['//'],
