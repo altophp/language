@@ -22,7 +22,7 @@ return new Language(
     slug: 'c',
     type: LanguageType::Programming,
     extensions: ['.c', '.h'],
-    aliases: ['c'],
+    aliases: ['c', 'h'],
     year: 1972,
     markers: new CodeMarkers(
         lineComments: ['//'],

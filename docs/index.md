@@ -1,6 +1,6 @@
 # Alto Language
 
-Alto Language resolves immutable metadata for 62 programming and document
+Alto Language resolves immutable metadata for 63 programming and document
 languages from slugs, aliases, extensions, and exact filenames.
 
 ```php

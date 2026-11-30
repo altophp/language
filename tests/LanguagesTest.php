@@ -42,6 +42,20 @@ final class LanguagesTest extends TestCase
         self::assertSame('go', Languages::fromAlias('golang')?->slug);
     }
 
+    public function testRestructuredTextAndCodeHighlightAliases(): void
+    {
+        self::assertSame('rst', Languages::fromExtension('.rst')?->slug);
+        self::assertSame('rst', Languages::fromExtension('.rest')?->slug);
+        self::assertSame('rst', Languages::fromAlias('restructuredtext')?->slug);
+        self::assertSame('c', Languages::fromAlias('h')?->slug);
+        self::assertSame('cpp', Languages::fromAlias('cc')?->slug);
+        self::assertSame('cpp', Languages::fromAlias('hpp')?->slug);
+        self::assertSame('cpp', Languages::fromAlias('hxx')?->slug);
+        self::assertSame('kotlin', Languages::fromAlias('kts')?->slug);
+        // "rest" keeps naming HTTP request files.
+        self::assertSame('http', Languages::fromAlias('rest')?->slug);
+    }
+
     public function testFromFilename(): void
     {
         self::assertSame('rust', Languages::fromFilename('main.rs')?->slug);
